@@ -578,7 +578,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Compare alternatives before adopting one** with [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) by [lijiaqi-AI-Product-Manager](https://github.com/lijiaqi-AI-Product-Manager). Compare 2–4 answers, files or pages in DSH Desktop/Web with Chinese/English UI and shared context. 581★, MIT.
+- **Compare alternatives before adopting one** with [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) by [lijiaqi-AI-Product-Manager](https://github.com/lijiaqi-AI-Product-Manager). Compare 2–6 answers, files or pages in DSH Desktop/Web with 11 interface languages and shared context. 580★, MIT.
 
   <details>
   <summary>Install</summary>
