@@ -51,7 +51,7 @@ that actually install, sorted by the job they do for you instead of the alphabet
 | **What landed since last time** | [Recently added](#-recently-added) |
 
 <!-- fullcatalog:start -->
-- **Full catalog:** every DSH plugin this list resolves (199) in [CATALOG.md](CATALOG.md)
+- **Full catalog:** every DSH plugin this list resolves (197) in [CATALOG.md](CATALOG.md)
 <!-- fullcatalog:end -->
 - **Machine-readable:** the same rows as data in [catalog.csv](catalog.csv) and [plugins.json](plugins.json), which [dsh-market](https://github.com/dsh-market/dsh-market) reads if you point `DSHM_REGISTRY_URL` at its raw URL
 
@@ -189,7 +189,7 @@ if you would rather browse from inside the app.
 <!-- catalog:start -->
 ### See and understand
 
-- **Paste an image and get structured evidence back** with [modlens](https://github.com/liustack/modlens) by [liustack](https://github.com/liustack). OCR, layout, and semantics for text-only models, not a guess. 5,174★, MIT.
+- **Paste an image and get structured evidence back** with [modlens](https://github.com/liustack/modlens) by [liustack](https://github.com/liustack). OCR, layout, and semantics for text-only models, not a guess. 5,210★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -200,7 +200,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Use a free, keyless vision route plus pixel tools** with [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) by [ysr666](https://github.com/ysr666). OCR, grounding, crop, pixel diff, and screenshots. No API key. 1,316★, MIT.
+- **Use a free, keyless vision route plus pixel tools** with [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) by [ysr666](https://github.com/ysr666). OCR, grounding, crop, pixel diff, and screenshots. No API key. 1,332★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -211,7 +211,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Ask questions about a pasted screenshot** with [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) by [Anionex](https://github.com/Anionex). Image Q&A, long-screenshot OCR, and UI-to-code restoration for text-only models. 959★, MIT.
+- **Ask questions about a pasted screenshot** with [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) by [Anionex](https://github.com/Anionex). Image Q&A, long-screenshot OCR, and UI-to-code restoration for text-only models. 961★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -236,7 +236,7 @@ if you would rather browse from inside the app.
 
 ### Search the web
 
-- **Ask the web or X and get structured evidence back** with [modsearch](https://github.com/liustack/modsearch) by [liustack](https://github.com/liustack). Search, scrape, and citations for models with no native web access. 1,103★, MIT.
+- **Ask the web or X and get structured evidence back** with [modsearch](https://github.com/liustack/modsearch) by [liustack](https://github.com/liustack). Search, scrape, and citations for models with no native web access. 1,117★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -247,7 +247,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Add a multi-provider web search backend** with [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) by [anysearch-team](https://github.com/anysearch-team). One search tool that routes across several providers instead of locking you to one. 716★, MIT.
+- **Add a multi-provider web search backend** with [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) by [anysearch-team](https://github.com/anysearch-team). One search tool that routes across several providers instead of locking you to one. 696★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -258,7 +258,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get persistent, cached multi-engine search** with [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) by [anweat](https://github.com/anweat). SQLite and LRU caching plus real page rendering, so repeat queries do not re-fetch. 95★, MIT.
+- **Get persistent, cached multi-engine search** with [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) by [anweat](https://github.com/anweat). SQLite and LRU caching plus real page rendering, so repeat queries do not re-fetch. 96★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -283,7 +283,7 @@ if you would rather browse from inside the app.
 
 ### Remember between sessions
 
-- **Get a three-tier memory control plane** with [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) by [omdsh-dev](https://github.com/omdsh-dev). Persistent runtime context, searchable project documents, and pluggable long-term memory in one plugin. 1,257★, MIT.
+- **Get a three-tier memory control plane** with [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) by [omdsh-dev](https://github.com/omdsh-dev). Persistent runtime context, searchable project documents, and pluggable long-term memory in one plugin. 1,299★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -316,7 +316,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Store memory as Markdown you can read and edit yourself** with [mneme](https://github.com/slow-stack/mneme) by [modusensus](https://github.com/modusensus). Offline semantic search over an entity-attribute-timeline, with nightly self-consolidation. 275★, MIT.
+- **Store memory as Markdown you can read and edit yourself** with [mneme](https://github.com/slow-stack/mneme) by [modusensus](https://github.com/modusensus). Offline semantic search over an entity-attribute-timeline, with nightly self-consolidation. 279★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -327,7 +327,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Let your agent write and manage its own skills between sessions** with [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) by [csyangwen](https://github.com/csyangwen). Five-track memory, git-branch awareness, and a self-review pass at the end of every turn. 983★, MIT.
+- **Let your agent write and manage its own skills between sessions** with [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) by [csyangwen](https://github.com/csyangwen). Five-track memory, git-branch awareness, and a self-review pass at the end of every turn. 1,012★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -341,7 +341,7 @@ if you would rather browse from inside the app.
 
 ### Reshape the interface
 
-- **Add a task board, git graph, and mobile remote UI** with [dsh-web](https://github.com/zhu1090093659/dsh-web) by [zhu1090093659](https://github.com/zhu1090093659). A whole plugin bundle for the Web GUI, live token stats and a skin center included. 10,804★, Apache-2.0.
+- **Add a task board, git graph, and mobile remote UI** with [dsh-web](https://github.com/zhu1090093659/dsh-web) by [zhu1090093659](https://github.com/zhu1090093659). A whole plugin bundle for the Web GUI, live token stats and a skin center included. 10,866★, Apache-2.0.
 
   <details>
   <summary>Install</summary>
@@ -352,7 +352,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Run DSH in a Claude Code style terminal UI** with [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) by [ccch1mneyyy](https://github.com/ccch1mneyyy). Live status line, streaming thought expansion, double-Esc rollback. 8,995★, MIT.
+- **Run DSH in a Claude Code style terminal UI** with [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) by [ccch1mneyyy](https://github.com/ccch1mneyyy). Live status line, streaming thought expansion, double-Esc rollback. 9,262★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -363,7 +363,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get interactive UI components inline in replies** with [dsh-genui](https://github.com/omdsh-dev/dsh-genui) by [omdsh-dev](https://github.com/omdsh-dev). Charts, forms, quizzes, Mermaid diagrams, and 3D scenes, with an event loop back to the model. 1,147★, MIT.
+- **Get interactive UI components inline in replies** with [dsh-genui](https://github.com/omdsh-dev/dsh-genui) by [omdsh-dev](https://github.com/omdsh-dev). Charts, forms, quizzes, Mermaid diagrams, and 3D scenes, with an event loop back to the model. 1,174★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -374,7 +374,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Turn model output into visualization cards** with [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) by [Nagi-ovo](https://github.com/Nagi-ovo). Renders interactive cards directly inside the conversation. 358★, BSD-3-Clause.
+- **Turn model output into visualization cards** with [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) by [Nagi-ovo](https://github.com/Nagi-ovo). Renders interactive cards directly inside the conversation. 359★, BSD-3-Clause.
 
   <details>
   <summary>Install</summary>
@@ -385,7 +385,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get an open sidebar foundation other plugins can register into** with [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) by [omdsh-dev](https://github.com/omdsh-dev). Built-in file editor, terminal, Git, and sub-agent pages out of the box. 5,483★, MIT.
+- **Get an open sidebar foundation other plugins can register into** with [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) by [omdsh-dev](https://github.com/omdsh-dev). Built-in file editor, terminal, Git, and sub-agent pages out of the box. 5,542★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -396,7 +396,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **See exactly what your context window is made of** with [dsh-context](https://github.com/bowenliang123/dsh-context) by [bowenliang123](https://github.com/bowenliang123). A context dashboard and browser for composition, breakdown, and compaction events. 5,802★, Apache-2.0.
+- **See exactly what your context window is made of** with [dsh-context](https://github.com/bowenliang123/dsh-context) by [bowenliang123](https://github.com/bowenliang123). A context dashboard and browser for composition, breakdown, and compaction events. 5,691★, Apache-2.0.
 
   <details>
   <summary>Install</summary>
@@ -407,7 +407,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Explore a conversation as a branching canvas** with [dsh-synapse](https://github.com/liangmianya/dsh-synapse) by [liangmianya](https://github.com/liangmianya). A visual, non-linear workspace for sessions instead of one long scroll. 1,271★, MIT.
+- **Explore a conversation as a branching canvas** with [dsh-synapse](https://github.com/liangmianya/dsh-synapse) by [liangmianya](https://github.com/liangmianya). A visual, non-linear workspace for sessions instead of one long scroll. 1,354★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -418,7 +418,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Read a simplified view of a session** with [dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) by [dingyi222666](https://github.com/dingyi222666). Strips a conversation down to the final output, for when you just want the answer. 20★.
+- **Read a simplified view of a session** with [dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) by [dingyi222666](https://github.com/dingyi222666). Strips a conversation down to the final output, for when you just want the answer. 19★.
 
   <details>
   <summary>Install</summary>
@@ -429,7 +429,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Keep branching from any answer at any depth** with [dsh-nested-followups](https://github.com/sluminositys/dsh-nested-followups) by [sluminositys](https://github.com/sluminositys). The fork rule repeats without a plugin-defined depth limit; every level is a real, read-only session, the main task stays untouched, and Tree View keeps the trail attached. 55★, MIT.
+- **Keep branching from any answer at any depth** with [dsh-nested-followups](https://github.com/sluminositys/dsh-nested-followups) by [sluminositys](https://github.com/sluminositys). The fork rule repeats without a plugin-defined depth limit; every level is a real, read-only session, the main task stays untouched, and Tree View keeps the trail attached. 54★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -454,7 +454,7 @@ if you would rather browse from inside the app.
 
 ### Make it yours
 
-- **Skin DSH with the Catppuccin palette** with [dsh-catppuccin-theme](https://github.com/NoNameLeGo/dsh-catppuccin-theme) by [NoNameLeGo](https://github.com/NoNameLeGo). Latte, Frappe, Macchiato, and Mocha, one-click switch, with an optional glass finish. 89★, MIT.
+- **Skin DSH with the Catppuccin palette** with [dsh-catppuccin-theme](https://github.com/NoNameLeGo/dsh-catppuccin-theme) by [NoNameLeGo](https://github.com/NoNameLeGo). Latte, Frappe, Macchiato, and Mocha, one-click switch, with an optional glass finish. 90★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -465,7 +465,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Install a desktop pet in one line** with [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) by [PC2005-cloud](https://github.com/PC2005-cloud). 28 transparent animations ready to go, or build your own from the included asset pipeline. 7,209★, MIT.
+- **Install a desktop pet in one line** with [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) by [PC2005-cloud](https://github.com/PC2005-cloud). 28 transparent animations ready to go, or build your own from the included asset pipeline. 7,355★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -476,7 +476,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Reskin DSH with an industrial fan-art shell** with [dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) by [rison114514](https://github.com/rison114514). A full alternate UI treatment for the Web GUI, unofficial and clearly labelled as such. 99★.
+- **Reskin DSH with an industrial fan-art shell** with [dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) by [rison114514](https://github.com/rison114514). A full alternate UI treatment for the Web GUI, unofficial and clearly labelled as such. 100★.
 
   <details>
   <summary>Install</summary>
@@ -487,7 +487,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Turn the whole interface into frosted glass** with [DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin) by [WYH66666666](https://github.com/WYH66666666). Adjustable blur and frost on every panel, off switch returns you to the stock UI instantly. 441★, MIT.
+- **Turn the whole interface into frosted glass** with [DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin) by [WYH66666666](https://github.com/WYH66666666). Adjustable blur and frost on every panel, off switch returns you to the stock UI instantly. 438★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -501,7 +501,7 @@ if you would rather browse from inside the app.
 
 ### Boost coding workflow
 
-- **Attach a workspace file to your prompt by searching for it** with [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) by [FSMargoo](https://github.com/FSMargoo). Codex-style @file mentions in the composer. 578★, MIT.
+- **Attach a workspace file to your prompt by searching for it** with [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) by [FSMargoo](https://github.com/FSMargoo). Codex-style @file mentions in the composer. 582★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -523,7 +523,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Write declarative allow, deny, and ask rules for tools** with [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) by [PerryLink](https://github.com/PerryLink). Claude-Code-style rules matched on tool name, arguments, and workspace path, with a session-log audit. 148★, Apache-2.0.
+- **Write declarative allow, deny, and ask rules for tools** with [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) by [PerryLink](https://github.com/PerryLink). Claude-Code-style rules matched on tool name, arguments, and workspace path, with a session-log audit. 139★, Apache-2.0.
 
   <details>
   <summary>Install</summary>
@@ -556,7 +556,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Roll a conversation and the workspace back together** with [dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) by [Anionex](https://github.com/Anionex). A persistent change ledger undoes code state alongside chat state. 162★, BSD-3-Clause.
+- **Roll a conversation and the workspace back together** with [dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) by [Anionex](https://github.com/Anionex). A persistent change ledger undoes code state alongside chat state. 161★, BSD-3-Clause.
 
   <details>
   <summary>Install</summary>
@@ -581,7 +581,7 @@ if you would rather browse from inside the app.
 
 ### Run a team of agents
 
-- **Dispatch work across a team of agents** with [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) by [NanmiCoder](https://github.com/NanmiCoder). Coordinated multi-agent execution instead of one model doing everything serially. 3,317★, MIT.
+- **Dispatch work across a team of agents** with [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) by [NanmiCoder](https://github.com/NanmiCoder). Coordinated multi-agent execution instead of one model doing everything serially. 3,415★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -603,7 +603,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Run persistent multi-model teams with a real console** with [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) by [toolclub](https://github.com/toolclub). Dynamic lead planning, bounded task graphs, and per-agent model and tool settings. 288★, MIT.
+- **Run persistent multi-model teams with a real console** with [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) by [toolclub](https://github.com/toolclub). Dynamic lead planning, bounded task graphs, and per-agent model and tool settings. 265★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -639,7 +639,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Preview and edit spreadsheets, docs, and slides inline** with [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) by [dream-num](https://github.com/dream-num). Full office document editing inside DSH, powered by Univer. 801★, Apache-2.0.
+- **Preview and edit spreadsheets, docs, and slides inline** with [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) by [dream-num](https://github.com/dream-num). Full office document editing inside DSH, powered by Univer. 812★, Apache-2.0.
 
   <details>
   <summary>Install</summary>
@@ -650,7 +650,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get a real file tree in the sidebar** with [dsh-file-explorer](https://github.com/joejojoking-cloud/dsh-file-explorer) by [joejojoking-cloud](https://github.com/joejojoking-cloud). Preview, syntax-highlighted in-panel editing, and a VS Code hand-off. 21★.
+- **Get a real file tree in the sidebar** with [dsh-file-explorer](https://github.com/joejojoking-cloud/dsh-file-explorer) by [joejojoking-cloud](https://github.com/joejojoking-cloud). Preview, syntax-highlighted in-panel editing, and a VS Code hand-off. 22★.
 
   <details>
   <summary>Install</summary>
@@ -661,7 +661,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Turn PDFs and Office files into clean Markdown** with [dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru) by [HuanLinOTO](https://github.com/HuanLinOTO). Exposes MinerU document parsing as a tool the model can call directly. 52★.
+- **Turn PDFs and Office files into clean Markdown** with [dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru) by [HuanLinOTO](https://github.com/HuanLinOTO). Exposes MinerU document parsing as a tool the model can call directly. 53★.
 
   <details>
   <summary>Install</summary>
@@ -708,7 +708,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Review a diff the moment the agent makes it** with [dsh-file-review](https://github.com/left0ver/dsh-file-review) by [left0ver](https://github.com/left0ver). See exactly what changed in a file right after an edit, before you keep going. 44★, MIT.
+- **Review a diff the moment the agent makes it** with [dsh-file-review](https://github.com/left0ver/dsh-file-review) by [left0ver](https://github.com/left0ver). See exactly what changed in a file right after an edit, before you keep going. 43★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -733,7 +733,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Connect nine chat platforms to DSH at once** with [dsh-im](https://github.com/xmanrui/dsh-im) by [xmanrui](https://github.com/xmanrui). Feishu, WeChat, DingTalk, QQ, Slack, Telegram, Discord, WhatsApp, and WeCom, via QR code or credentials. 4,081★, MIT.
+- **Connect nine chat platforms to DSH at once** with [dsh-im](https://github.com/xmanrui/dsh-im) by [xmanrui](https://github.com/xmanrui). Feishu, WeChat, DingTalk, QQ, Slack, Telegram, Discord, WhatsApp, and WeCom, via QR code or credentials. 4,161★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -744,7 +744,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Wire a QQ bot into DSH with Tencent's own plugin** with [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) by [tencent-connect](https://github.com/tencent-connect). The official connector for the QQ Bot platform. 679★, MIT.
+- **Wire a QQ bot into DSH with Tencent's own plugin** with [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) by [tencent-connect](https://github.com/tencent-connect). The official connector for the QQ Bot platform. 691★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -766,7 +766,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get a desktop notification when a turn finishes** with [dsh-notification](https://github.com/omdsh-dev/dsh-notification) by [omdsh-dev](https://github.com/omdsh-dev). Per-outcome controls and keyword rules decide what actually pings you. 96★, MIT.
+- **Get a desktop notification when a turn finishes** with [dsh-notification](https://github.com/omdsh-dev/dsh-notification) by [omdsh-dev](https://github.com/omdsh-dev). Per-outcome controls and keyword rules decide what actually pings you. 95★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -780,7 +780,7 @@ if you would rather browse from inside the app.
 
 ### Remote access and mobile
 
-- **Scan a QR code to reach your desktop DSH from your phone** with [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) by [shaobeichen](https://github.com/shaobeichen). Real-time mirrored access over LAN or the public internet. 3,327★, GPL-2.0.
+- **Scan a QR code to reach your desktop DSH from your phone** with [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) by [shaobeichen](https://github.com/shaobeichen). Real-time mirrored access over LAN or the public internet. 3,388★, GPL-2.0.
 
   <details>
   <summary>Install</summary>
@@ -791,7 +791,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Reach your dev machine with no server at all** with [dsh-tether](https://github.com/zexadev/dsh-tether) by [zexadev](https://github.com/zexadev). Peer-to-peer connection over iroh, works across networks without renting a relay. 116★, MIT.
+- **Reach your dev machine with no server at all** with [dsh-tether](https://github.com/zexadev/dsh-tether) by [zexadev](https://github.com/zexadev). Peer-to-peer connection over iroh, works across networks without renting a relay. 123★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -813,7 +813,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Chat with your local DSH from WeChat or QQ** with [dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) by [wenbin-wb](https://github.com/wenbin-wb). Multi-channel remote access with no public server required, streaming output and workspace switching included. 274★, MIT.
+- **Chat with your local DSH from WeChat or QQ** with [dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) by [wenbin-wb](https://github.com/wenbin-wb). Multi-channel remote access with no public server required, streaming output and workspace switching included. 269★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -827,7 +827,7 @@ if you would rather browse from inside the app.
 
 ### Usage, cost, and account tracking
 
-- **Track session and daily cost against a budget** with [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) by [Han-1413141](https://github.com/Han-1413141). Provider balances, peak and off-peak pricing, and a 90-plus model pricing catalog, kept in sync automatically. 825★, MIT.
+- **Track session and daily cost against a budget** with [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) by [Han-1413141](https://github.com/Han-1413141). Provider balances, peak and off-peak pricing, and a 90-plus model pricing catalog, kept in sync automatically. 868★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -838,7 +838,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **See provider balances and quota burn in one panel** with [dsh-usage-stats](https://github.com/Ychris12138/dsh-usage-stats) by [Ychris12138](https://github.com/Ychris12138). Token-usage analytics for the Web GUI, refreshed live. 199★, MIT.
+- **See provider balances and quota burn in one panel** with [dsh-usage-stats](https://github.com/Ychris12138/dsh-usage-stats) by [Ychris12138](https://github.com/Ychris12138). Token-usage analytics for the Web GUI, refreshed live. 202★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -849,7 +849,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Track token usage with zero setup** with [TokenLedger](https://github.com/zh667/TokenLedger) by [zh667](https://github.com/zh667). Attributes usage per relay site, no credentials or config file needed. 211★, MIT.
+- **Track token usage with zero setup** with [TokenLedger](https://github.com/zh667/TokenLedger) by [zh667](https://github.com/zh667). Attributes usage per relay site, no credentials or config file needed. 205★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -874,7 +874,7 @@ if you would rather browse from inside the app.
 
 ### Find and manage plugins
 
-- **Browse and install plugins without leaving the app** with [dsh-market](https://github.com/dsh-market/dsh-market) by [dsh-market](https://github.com/dsh-market). Search, category filters, and one-click install from inside settings. 14,683★, MIT.
+- **Browse and install plugins without leaving the app** with [dsh-market](https://github.com/dsh-market/dsh-market) by [dsh-market](https://github.com/dsh-market). Search, category filters, and one-click install from inside settings. 15,192★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -885,7 +885,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Ask your agent to find a plugin for you** with [dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) by [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin). Searches the live GitHub dsh-plugin topic by keyword, star-ranked. 246★, MIT.
+- **Ask your agent to find a plugin for you** with [dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) by [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin). Searches the live GitHub dsh-plugin topic by keyword, star-ranked. 247★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -929,7 +929,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Manage every plugin from one panel** with [dsh-web-plugin-manager](https://github.com/LX2000WASD/dsh-web-plugin-manager) by [LX2000WASD](https://github.com/LX2000WASD). Enable, disable, install, update, and health-check, dependency and conflict analysis included. 65★, MIT.
+- **Manage every plugin from one panel** with [dsh-web-plugin-manager](https://github.com/LX2000WASD/dsh-web-plugin-manager) by [LX2000WASD](https://github.com/LX2000WASD). Enable, disable, install, update, and health-check, dependency and conflict analysis included. 64★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -943,7 +943,7 @@ if you would rather browse from inside the app.
 
 ### Providers and subscriptions
 
-- **Use a ChatGPT, Claude, or X Premium subscription as a DSH provider** with [dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) by [V1ki](https://github.com/V1ki). OAuth login in the Web UI, no separate API keys to manage. 674★, MIT.
+- **Use a ChatGPT, Claude, or X Premium subscription as a DSH provider** with [dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) by [V1ki](https://github.com/V1ki). OAuth login in the Web UI, no separate API keys to manage. 684★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -965,7 +965,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Use a ChatGPT or Codex subscription in DSH without an API key or Codex CLI** with [dsh-codex-subscription](https://github.com/WSL043/dsh-codex-subscription) by [WSL043](https://github.com/WSL043). OAuth sign-in with models, quota, search, and image tools. 599★, MIT.
+- **Use a ChatGPT or Codex subscription in DSH without an API key or Codex CLI** with [dsh-codex-subscription](https://github.com/WSL043/dsh-codex-subscription) by [WSL043](https://github.com/WSL043). OAuth sign-in with models, quota, search, and image tools. 634★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -990,7 +990,7 @@ if you would rather browse from inside the app.
 
 ### Security and safety
 
-- **Audit your API relay for prompt injection and worse** with [api-relay-audit](https://github.com/toby-bridges/api-relay-audit) by [toby-bridges](https://github.com/toby-bridges). A local, offline scan for model substitution, tool-call rewriting, and error leakage on any LLM proxy. 942★, AGPL-3.0.
+- **Audit your API relay for prompt injection and worse** with [api-relay-audit](https://github.com/toby-bridges/api-relay-audit) by [toby-bridges](https://github.com/toby-bridges). A local, offline scan for model substitution, tool-call rewriting, and error leakage on any LLM proxy. 943★, AGPL-3.0.
 
   <details>
   <summary>Install</summary>
@@ -1001,7 +1001,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Have a second model review approval requests** with [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) by [PerryLink](https://github.com/PerryLink). A read-only reviewer returns allow or deny with reasons, fails closed by default, fully auditable. 260★, Apache-2.0.
+- **Have a second model review approval requests** with [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) by [PerryLink](https://github.com/PerryLink). A read-only reviewer returns allow or deny with reasons, fails closed by default, fully auditable. 262★, Apache-2.0.
 
   <details>
   <summary>Install</summary>
@@ -1055,7 +1055,7 @@ if you would rather browse from inside the app.
 
 ### Domain specific
 
-- **Get expert guidance for HarmonyOS NEXT development** with [harmony-next.skills](https://github.com/linhay/harmony-next.skills) by [linhay](https://github.com/linhay). IDE workflow, API references, DevEco and emulator automation. 381★.
+- **Get expert guidance for HarmonyOS NEXT development** with [harmony-next.skills](https://github.com/linhay/harmony-next.skills) by [linhay](https://github.com/linhay). IDE workflow, API references, DevEco and emulator automation. 382★.
 
   <details>
   <summary>Install</summary>
@@ -1066,7 +1066,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Drive Blender from a conversation** with [blender](https://github.com/CheshireJCat/blender) by [CheshireJCat](https://github.com/CheshireJCat). Modeling, reconstruction, rendering, validation, and export workflows. 86★, MIT.
+- **Drive Blender from a conversation** with [blender](https://github.com/CheshireJCat/blender) by [CheshireJCat](https://github.com/CheshireJCat). Modeling, reconstruction, rendering, validation, and export workflows. 88★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -1088,7 +1088,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Get a trading research workbench** with [dsh-trading](https://github.com/maddogfinance/dsh-trading) by [maddogfinance](https://github.com/maddogfinance). A typed market-data layer, deterministic indicators, and interactive chart cards. 45★, MIT.
+- **Get a trading research workbench** with [dsh-trading](https://github.com/maddogfinance/dsh-trading) by [maddogfinance](https://github.com/maddogfinance). A typed market-data layer, deterministic indicators, and interactive chart cards. 46★, MIT.
 
   <details>
   <summary>Install</summary>
@@ -1099,7 +1099,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Deploy a project and provision infrastructure from chat** with [sealos-skills](https://github.com/labring/sealos-skills) by [labring](https://github.com/labring). Databases, object storage, and one-command deploys on Sealos. 85★.
+- **Deploy a project and provision infrastructure from chat** with [sealos-skills](https://github.com/labring/sealos-skills) by [labring](https://github.com/labring). Databases, object storage, and one-command deploys on Sealos. 86★.
 
   <details>
   <summary>Install</summary>
@@ -1110,7 +1110,7 @@ if you would rather browse from inside the app.
 
   </details>
 
-- **Switch DSH into a penetration-testing mode** with [dsh-pentest](https://github.com/howmp/dsh-pentest) by [howmp](https://github.com/howmp). Purpose-built for authorized security research and testing workflows. 627★.
+- **Switch DSH into a penetration-testing mode** with [dsh-pentest](https://github.com/howmp/dsh-pentest) by [howmp](https://github.com/howmp). Purpose-built for authorized security research and testing workflows. 628★.
 
   <details>
   <summary>Install</summary>
