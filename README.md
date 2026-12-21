@@ -988,6 +988,17 @@ if you would rather browse from inside the app.
   </details>
 
 
+- **Route 226+ DeepSeek, OpenAI, Claude, and Gemini models via one key** with [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) by [BullModel](https://github.com/BullModel). Registers an OpenAI- and Anthropic-compatible LLM provider and model catalog tools via `dsh.bundle.patch`. 0★, MIT.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel
+  ```
+
+  </details>
+
 ### Security and safety
 
 - **Audit your API relay for prompt injection and worse** with [api-relay-audit](https://github.com/toby-bridges/api-relay-audit) by [toby-bridges](https://github.com/toby-bridges). A local, offline scan for model substitution, tool-call rewriting, and error leakage on any LLM proxy. 943★, AGPL-3.0.
