@@ -339,6 +339,17 @@ if you would rather browse from inside the app.
   </details>
 
 
+- **Carry current workspace agreements across sessions** with [solopup-memory](https://github.com/OakcoderX/solopup-memory) by [OakcoderX](https://github.com/OakcoderX). Source-linked corrections and workspace-scoped recall; 0.32.0 for DSH 0.3.0-rc.1/rc.2. 4★, MIT.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts
+  ```
+
+  </details>
+
 ### Reshape the interface
 
 - **Add a task board, git graph, and mobile remote UI** with [dsh-web](https://github.com/zhu1090093659/dsh-web) by [zhu1090093659](https://github.com/zhu1090093659). A whole plugin bundle for the Web GUI, live token stats and a skin center included. 10,866★, Apache-2.0.
