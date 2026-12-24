@@ -987,6 +987,18 @@ if you would rather browse from inside the app.
 
   </details>
 
+- **Add a Shenkongdu provider for Chinese LLMs** with [dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) by [sinogate-hq](https://github.com/sinogate-hq). Adds tools to list models, generate images, and compare models. 3★, MIT.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu
+  ```
+
+  </details>
+
+
 
 ### Security and safety
 
