@@ -1121,6 +1121,17 @@ if you would rather browse from inside the app.
 
   </details>
 
+- **Draft, schedule, and publish social media posts across 15 networks** with [dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) by [bulkpublish](https://github.com/bulkpublish). Connects DSH to the hosted BulkPublish MCP server for posts, media, analytics, and inbox on real accounts. 0★, MIT.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile web add dsh-plugin-bulkpublish
+  ```
+
+  </details>
+
 - **Draft documents in chat and review each edit before it lands** with [dsh-qingagent](https://github.com/void2anything/dsh-qingagent) by [void2anything](https://github.com/void2anything). Typeset rice-paper panel renders mermaid, drawio, tables, and KaTeX. Needs the open-source QingAgent desktop client running. 2★, Apache-2.0.
 
   <details>
