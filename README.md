@@ -363,6 +363,17 @@ if you would rather browse from inside the app.
 
   </details>
 
+- **Find interactive projects to try in the sidebar** with [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) by [Beacon AI Labs](https://github.com/beacon-ai-labs). Search from chat and preview games, 3D scenes and charts in DSH Web. 80★, DSH Explore Plugin License.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact
+  ```
+
+  </details>
+
 - **Get interactive UI components inline in replies** with [dsh-genui](https://github.com/omdsh-dev/dsh-genui) by [omdsh-dev](https://github.com/omdsh-dev). Charts, forms, quizzes, Mermaid diagrams, and 3D scenes, with an event loop back to the model. 1,198★, MIT.
 
   <details>
