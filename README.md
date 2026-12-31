@@ -450,7 +450,16 @@ if you would rather browse from inside the app.
   ```
 
   </details>
+- **Rewrite a draft into a clearer prompt and attach a structured intent brief** with [dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) by [zexuanl070-del](https://github.com/zexuanl070-del). A prompt optimizer in the DSH composer (five modes, streamed, undoable, never auto-sent) plus an advisory intent brief after each human message; the original message is never changed. 0★, MIT.
 
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter
+  ```
+
+  </details>
 
 ### Make it yours
 
